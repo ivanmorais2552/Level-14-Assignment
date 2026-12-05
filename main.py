@@ -4,9 +4,12 @@ import pandas as pd
 from bs4 import BeautifulSoup
 from team_season import TeamSeason
 
+# Initialize Variables
 page_number = 1
 team_seasons = []
 
+# Create While loop that is true until their are no more rows of teams on the page (line 20).
+# Add teams data to object. Continues to next page.
 while True:
     url = f"https://www.scrapethissite.com/pages/forms/?page_num={page_number}&per_page=100"
     response = requests.get(url, timeout=10)
